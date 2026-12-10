@@ -2,3 +2,22 @@
 [07:39:53.5503] WARN  XmlData             '0x68b8' and '0x935f' have the same id of 'Gil Shot1'
 [07:42:30.4560] WARN  XmlData             '0x017a' and '0x6802' have the same id of 'Pandora's Box'
 [07:42:30.7127] WARN  XmlData             '0x68b8' and '0x935f' have the same id of 'Gil Shot1'
+[11:56:55.6446] WARN  XmlData             '0x017a' and '0x6802' have the same id of 'Pandora's Box'
+[11:56:55.8871] WARN  XmlData             '0x68b8' and '0x935f' have the same id of 'Gil Shot1'
+[11:56:59.9162] WARN  GameClient          Game server error 1: 1.2.3
+[11:58:46.5482] WARN  GL                  DebugTypePerformance DebugSeverityMedium #131218 (DebugSourceApi): Program/shader state performance warning: Vertex shader in program 3 is being recompiled based on GL state.
+[11:58:48.5696] WARN  AudioSystem         Unable to load sound 'monster/archdemon_hit': Asset not found in Assets.pak: Sfx/monster/archdemon_hit.mp3
+[11:58:48.5697] WARN  AudioSystem         Unable to load sound 'monster/archdemon_death': Asset not found in Assets.pak: Sfx/monster/archdemon_death.mp3
+[11:58:48.5841] WARN  AudioSystem         Unable to load sound 'monster/lich_hit': Asset not found in Assets.pak: Sfx/monster/lich_hit.mp3
+[11:58:48.5844] WARN  AudioSystem         Unable to load sound 'monster/lich_death': Asset not found in Assets.pak: Sfx/monster/lich_death.mp3
+[12:01:31.4126] WARN  GameClient          Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[12:02:19.7165] WARN  AudioSystem         Unable to load sound 'monster/hobbits_hit': Asset not found in Assets.pak: Sfx/monster/hobbits_hit.mp3
+[12:02:19.7166] WARN  AudioSystem         Unable to load sound 'monster/hobbits_death': Asset not found in Assets.pak: Sfx/monster/hobbits_death.mp3
+[12:10:11.6623] WARN  GameClient          The game server closed the connection.
+[12:12:59.6640] WARN  GameClient          Unable to read data from the transport connection: An existing connection was forcibly closed by the remote host..
+[14:48:50.3190] WARN  AudioSystem         Unable to load sound 'player/samurai_hit': Asset not found in Assets.pak: Sfx/player/samurai_hit.mp3
+[14:48:50.3192] WARN  AudioSystem         Unable to load sound 'player/samurai_death': Asset not found in Assets.pak: Sfx/player/samurai_death.mp3
+[15:34:41.7386] WARN  MapData             Unknown object 'Isle Omega Chest Keeper'.
+[15:34:41.7394] WARN  MapData             Unknown region 'No_Teleporting'.
+[15:41:49.7533] WARN  MapData             Unknown object 'Isle Omega Chest Keeper'.
+[15:41:49.7536] WARN  MapData             Unknown region 'No_Teleporting'.
