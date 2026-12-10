@@ -1,2 +1,4 @@
 [07:39:53.2756] WARN  XmlData             '0x017a' and '0x6802' have the same id of 'Pandora's Box'
 [07:39:53.5503] WARN  XmlData             '0x68b8' and '0x935f' have the same id of 'Gil Shot1'
+[07:42:30.4560] WARN  XmlData             '0x017a' and '0x6802' have the same id of 'Pandora's Box'
+[07:42:30.7127] WARN  XmlData             '0x68b8' and '0x935f' have the same id of 'Gil Shot1'
