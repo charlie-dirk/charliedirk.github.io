@@ -1,10 +1,10 @@
 {
-  "version": "0.1.4",
-  "pub_date": "2026-12-16T02:36:03Z",
+  "version": "0.1.5",
+  "pub_date": "2026-12-16T03:02:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWF5cTZHcHduVXNFY3hBZjZuaDlFeVVjckwyV05YZHpRNHlKZjhJRjB3Q2pDTi96Z0llK0pudjNGbUxueVNmeE5Wd1gzOHFCUFlSYU1jTklUdExES3VnTk9kZ2EyTEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg4NTYxCWZpbGU6QWxsIHRoZSBSZWFsbXMgTGF1bmNoZXJfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40Cm00Q2NIMTlUSWtLYXBscFRzR0xhbXRPYURkMVpYNHQ2djhYWWswUitJNmJwMlhvYWVqY2VJb2k3YnRGeWhwMWJmNlFib1VIT2pnUEVrem4rb09Ia0FnPT0K",
-      "url": "https://raw.githubusercontent.com/charlie-dirk/charliedirk.github.io/main/Launcher/AllTheRealmsSetup-0.1.4.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbWF5cTZHcHduVXZCWnJ6dTF6dW51Z1VuRy91UWdIVTNWREFJYWJmSkZiak5qQUtVYjV2Nm96THlybW5pL2M5YUtOU2JJZGcyZHV2V2ZsTktMNXl0NGxSUkxFbXRvRFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzkwMTI0CWZpbGU6QWxsIHRoZSBSZWFsbXMgTGF1bmNoZXJfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CllITDROdGZwenBib1JrV3J1RXpsblJUN1dpZ25HODFOODlqdUxUczZGV0ZITEFVbG9SanFXcFZWaVcrRVRZRkVkSmVaeVAzaUtPUXQ2dkQxV1Q5MkR3PT0K",
+      "url": "https://raw.githubusercontent.com/charlie-dirk/charliedirk.github.io/main/Launcher/AllTheRealmsSetup-0.1.5.exe"
     }
   }
 }
